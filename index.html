@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jeiberson Berra | Desarrollo Web, Carreras & Pagos en Tiempo Real</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .float-slow { animation: floatSlow 6s ease-in-out infinite; }
+    .glass-card {
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.88) 0%, rgba(2, 6, 23, 0.94) 100%);
+      backdrop-filter: blur(14px);
+    }
+  </style>
+</head>
+<body class="relative min-h-screen overflow-x-hidden bg-slate-950 text-slate-100 antialiased selection:bg-cyan-400/30 selection:text-cyan-200">
+
+  <!-- Luces ambientales de fondo -->
+  <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+    <div class="absolute -top-32 left-1/2 h-[420px] w-[760px] -translate-x-1/2 rounded-full bg-gradient-to-r from-emerald-500/20 via-cyan-500/20 to-violet-600/20 blur-3xl"></div>
+    <div class="absolute bottom-0 right-[-120px] h-[340px] w-[340px] rounded-full bg-emerald-500/10 blur-3xl"></div>
+    <div class="absolute top-1/2 left-[-140px] h-[320px] w-[320px] rounded-full bg-violet-600/10 blur-3xl"></div>
+  </div>
+
+  <!-- Barra de navegación -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/75 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      <a href="#" class="flex items-center gap-2.5 text-lg font-extrabold tracking-tight text-white">
+        <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-400 to-cyan-400 text-slate-950 shadow-lg shadow-emerald-500/25">
+          <i data-lucide="code-2" class="h-5 w-5"></i>
+        </span>
+        <span>JB<span class="bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent">.STUDIO</span></span>
+      </a>
+
+      <nav class="hidden gap-7 text-sm font-medium text-slate-300 md:flex">
+        <a href="#servicios" class="transition hover:text-emerald-300">Servicios</a>
+        <a href="#carreras-pagos" class="transition hover:text-cyan-300">Carreras & Pagos</a>
+        <a href="#proyectos" class="transition hover:text-emerald-300">Proyectos</a>
+        <a href="#contacto" class="transition hover:text-emerald-300">Contacto</a>
+      </nav>
+
+      <a href="https://wa.link/m2bjjy" target="_blank" class="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-emerald-400 to-cyan-400 px-4 py-2.5 text-sm font-bold text-slate-950 shadow-lg shadow-emerald-500/20 transition hover:brightness-110">
+        <i data-lucide="message-circle" class="h-4 w-4"></i>
+        Cotizar ya
+      </a>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-6">
+
+    <!-- Hero -->
+    <section class="relative py-20 sm:py-28">
+      <div class="grid items-center gap-12 lg:grid-cols-12">
+        <div class="lg:col-span-8">
+          <div class="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-500/10 px-4 py-1.5 text-xs font-semibold text-emerald-300 shadow-inner">
+            <span class="h-2 w-2 animate-pulse rounded-full bg-emerald-400"></span>
+            Disponible para contratos, lanzamientos y sistemas a medida
+          </div>
+
+          <h1 class="mt-6 text-4xl font-black tracking-tight text-white sm:text-6xl lg:text-[3.8rem] lg:leading-[1.08]">
+            Plataformas web que
+            <span class="bg-gradient-to-r from-emerald-300 via-cyan-300 to-violet-400 bg-clip-text text-transparent">
+              venden, automatizan y verifican pagos
+            </span>
+            en tiempo real
+          </h1>
+
+          <p class="mt-6 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+            Soy <strong class="text-white">Jeiberson Berra</strong>, desarrollador web enfocado en construir soluciones digitales rápidas, visuales y funcionales para negocios, tiendas online y organizadores de eventos. Diseño desde portales de marca y catálogos con panel administrativo hasta <strong class="text-cyan-300">sitios web para carreras, rifas y dinámicas con verificación de pago en tiempo real</strong>, reduciendo el trabajo manual por chat y dándole a tus clientes una experiencia clara desde el primer clic.
+          </p>
+
+          <div class="mt-9 flex flex-wrap gap-4">
+            <a href="https://wa.link/m2bjjy" target="_blank" class="inline-flex items-center gap-2.5 rounded-2xl bg-gradient-to-r from-emerald-400 to-cyan-400 px-7 py-3.5 text-sm font-bold text-slate-950 shadow-xl shadow-emerald-500/25 transition hover:scale-[1.02] hover:brightness-110">
+              <i data-lucide="message-circle" class="h-5 w-5"></i>
+              Hablar por WhatsApp
+            </a>
+            <a href="mailto:jeiberm543@gmail.com" class="inline-flex items-center gap-2.5 rounded-2xl border border-white/15 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-cyan-400/50 hover:bg-white/10">
+              <i data-lucide="mail" class="h-5 w-5 text-cyan-300"></i>
+              jeiberm543@gmail.com
+            </a>
+            <a href="#proyectos" class="inline-flex items-center gap-2 rounded-2xl border border-slate-800 bg-slate-900/80 px-5 py-3.5 text-sm font-semibold text-slate-200 transition hover:border-slate-600">
+              Ver proyectos
+            </a>
+          </div>
+        </div>
+
+        <!-- Tarjeta destacada lateral -->
+        <div class="lg:col-span-4">
+          <div class="float-slow glass-card relative overflow-hidden rounded-3xl border border-cyan-400/25 p-6 shadow-2xl shadow-cyan-950/50">
+            <div class="absolute -right-10 -top-10 h-32 w-32 rounded-full bg-cyan-400/15 blur-2xl"></div>
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-cyan-400/15 px-3 py-1 text-xs font-bold text-cyan-300">ENFOQUE CLAVE</span>
+              <i data-lucide="activity" class="h-5 w-5 text-emerald-400"></i>
+            </div>
+            <h2 class="mt-4 text-xl font-bold text-white">Control de Carreras & Pagos</h2>
+            <p class="mt-2 text-sm leading-relaxed text-slate-300">
+              Registro de participantes, reserva de números/cupos, carga de comprobantes y validación en tiempo real para evitar duplicados o ventas dobles.
+            </p>
+            <div class="mt-5 space-y-2.5 border-t border-white/10 pt-4 text-xs text-slate-200">
+              <div class="flex items-center justify-between">
+                <span class="text-slate-400">Estado de referencias</span>
+                <span class="rounded-md bg-emerald-500/20 px-2 py-0.5 font-semibold text-emerald-300">Verificado al instante</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-400">Sincronización de cupos</span>
+                <span class="rounded-md bg-cyan-500/20 px-2 py-0.5 font-semibold text-cyan-300">Tiempo real</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-400">Entrega y despliegue</span>
+                <span class="rounded-md bg-violet-500/20 px-2 py-0.5 font-semibold text-violet-300">Vercel / GitHub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Métricas rápidas -->
+      <div class="mt-14 grid gap-4 sm:grid-cols-3">
+        <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-5">
+          <p class="text-2xl font-extrabold text-white">100% Responsive</p>
+          <p class="mt-1 text-sm text-slate-400">Pensado para abrirse rápido en celulares, donde ocurre la mayoría de las compras.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-5">
+          <p class="text-2xl font-extrabold text-emerald-300">Pagos en Tiempo Real</p>
+          <p class="mt-1 text-sm text-slate-400">Flujos claros de comprobación, estados pendientes/aprobados y trazabilidad.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-white/[0.03] p-5">
+          <p class="text-2xl font-extrabold text-cyan-300">Paneles Autogestionables</p>
+          <p class="mt-1 text-sm text-slate-400">Administra enlaces, galería, promociones o eventos sin depender de terceros.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloque especial: Sitios web para carreras y verificación de pagos -->
+    <section id="carreras-pagos" class="py-10">
+      <div class="relative overflow-hidden rounded-3xl border border-cyan-400/25 bg-gradient-to-br from-slate-900 via-slate-900 to-cyan-950/50 p-8 sm:p-12">
+        <div class="max-w-3xl">
+          <span class="inline-flex items-center gap-2 rounded-full bg-cyan-400/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-cyan-300">
+            <i data-lucide="trophy" class="h-4 w-4"></i>
+            Especialidad: Carreras, Rifas & Eventos
+          </span>
+          <h2 class="mt-4 text-3xl font-extrabold text-white sm:text-4xl">
+            Sitios web para carreras con verificación de pago en tiempo real
+          </h2>
+          <p class="mt-4 text-base leading-relaxed text-slate-300">
+            Si organizas carreras, dinámicas, sorteos o recaudaciones, una hoja de cálculo o un chat saturado frena las ventas. Puedo desarrollar tu plataforma con selección visual de cupos o tickets, formulario de registro rápido, carga de referencia/comprobante, bloqueo temporal para evitar choques y tablero de verificación en tiempo real para aprobar o rechazar pagos al momento.
+          </p>
+        </div>
+
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-2xl border border-white/10 bg-slate-950/70 p-4">
+            <i data-lucide="scan-search" class="h-5 w-5 text-emerald-400"></i>
+            <h3 class="mt-3 font-bold text-white">Validación inmediata</h3>
+            <p class="mt-1 text-xs leading-relaxed text-slate-400">Control de referencias, montos y estados en vivo para tu equipo.</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-slate-950/70 p-4">
+            <i data-lucide="ticket" class="h-5 w-5 text-cyan-400"></i>
+            <h3 class="mt-3 font-bold text-white">Cupos sin duplicados</h3>
+            <p class="mt-1 text-xs leading-relaxed text-slate-400">Actualización instantánea de disponibilidad al apartar o confirmar.</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-slate-950/70 p-4">
+            <i data-lucide="bell-ring" class="h-5 w-5 text-violet-400"></i>
+            <h3 class="mt-3 font-bold text-white">Confirmación directa</h3>
+            <p class="mt-1 text-xs leading-relaxed text-slate-400">Comprobantes listos para compartir y acceso rápido a WhatsApp.</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-slate-950/70 p-4">
+            <i data-lucide="bar-chart-3" class="h-5 w-5 text-amber-400"></i>
+            <h3 class="mt-3 font-bold text-white">Métricas en vivo</h3>
+            <p class="mt-1 text-xs leading-relaxed text-slate-400">Visualiza recaudación, pendientes y participantes en un vistazo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-16">
+      <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+        <div>
+          <h2 class="text-3xl font-extrabold text-white">Servicios & Soluciones</h2>
+          <p class="mt-2 text-slate-400">Todo lo que hemos construido y podemos adaptar a tu negocio o al de tus amigos.</p>
+        </div>
+      </div>
+
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="glass-card rounded-2xl border border-white/10 p-6 transition hover:-translate-y-1 hover:border-emerald-400/50">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-300">
+            <i data-lucide="flag" class="h-5 w-5"></i>
+          </div>
+          <h3 class="mt-4 text-lg font-bold text-white">Webs para Carreras & Dinámicas</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-400">
+            Landing pages de alto impacto, contador de cupos, reglas claras, registro de participantes y verificación de pagos en tiempo real.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl border border-white/10 p-6 transition hover:-translate-y-1 hover:border-cyan-400/50">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-cyan-500/15 text-cyan-300">
+            <i data-lucide="store" class="h-5 w-5"></i>
+          </div>
+          <h3 class="mt-4 text-lg font-bold text-white">Portales Link-in-Bio & Tiendas</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-400">
+            Sitios listos para Instagram y TikTok con catálogo, galería de entregas, envíos y cierre directo por WhatsApp.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl border border-white/10 p-6 transition hover:-translate-y-1 hover:border-violet-400/50">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-violet-500/15 text-violet-300">
+            <i data-lucide="layout-dashboard" class="h-5 w-5"></i>
+          </div>
+          <h3 class="mt-4 text-lg font-bold text-white">Paneles de Administración</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-400">
+            Dashboards intuitivos para gestionar enlaces, imágenes, precios, estados de pago y publicaciones sin tocar código.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="border-t border-white/10 py-16">
+      <h2 class="text-3xl font-extrabold text-white">Proyectos & Demos</h2>
+      <p class="mt-2 text-slate-400">Ejemplos reales y espacios listos para sumar tus próximos encargos.</p>
+
+      <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <!-- Urban Store -->
+        <article class="glass-card flex flex-col justify-between rounded-3xl border border-emerald-400/25 p-6">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-300">En producción</span>
+              <a href="https://urban-store-gamma.vercel.app" target="_blank" class="text-slate-400 transition hover:text-white" title="Abrir Urban Store">
+                <i data-lucide="external-link" class="h-4 w-4"></i>
+              </a>
+            </div>
+            <h3 class="mt-4 text-xl font-bold text-white">Urban Store — Portal & Admin</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-300">
+              Portal web para tienda de calzado con accesos a Instagram, TikTok y WhatsApp, más panel administrativo para enlaces y fotos de entregas.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs text-slate-200">
+              <span class="rounded-lg bg-white/10 px-2.5 py-1">HTML</span>
+              <span class="rounded-lg bg-white/10 px-2.5 py-1">Tailwind CSS</span>
+              <span class="rounded-lg bg-white/10 px-2.5 py-1">Vercel</span>
+            </div>
+          </div>
+          <a href="https://urban-store-gamma.vercel.app" target="_blank" class="mt-6 inline-flex items-center gap-2 text-sm font-bold text-emerald-300 transition hover:text-emerald-200">
+            Visitar sitio <i data-lucide="arrow-right" class="h-4 w-4"></i>
+          </a>
+        </article>
+
+        <!-- Carreras & Pagos -->
+        <article class="glass-card flex flex-col justify-between rounded-3xl border border-cyan-400/25 p-6">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-cyan-500/15 px-3 py-1 text-xs font-bold text-cyan-300">Solución a medida</span>
+              <i data-lucide="shield-check" class="h-4 w-4 text-cyan-300"></i>
+            </div>
+            <h3 class="mt-4 text-xl font-bold text-white">Motor de Carreras & Pagos</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-300">
+              Arquitectura para eventos y carreras con selección de cupos, carga de comprobantes y verificación de pagos en tiempo real.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs text-slate-200">
+              <span class="rounded-lg bg-white/10 px-2.5 py-1">Tiempo Real</span>
+              <span class="rounded-lg bg-white/10 px-2.5 py-1">Panel Control</span>
+              <span class="rounded-lg bg-white/10 px-2.5 py-1">Mobile First</span>
+            </div>
+          </div>
+          <a href="https://wa.link/m2bjjy" target="_blank" class="mt-6 inline-flex items-center gap-2 text-sm font-bold text-cyan-300 transition hover:text-cyan-200">
+            Solicitar demo <i data-lucide="arrow-right" class="h-4 w-4"></i>
+          </a>
+        </article>
+
+        <!-- Proyectos de amigos / futuros -->
+        <article class="flex flex-col justify-between rounded-3xl border border-dashed border-white/20 bg-white/[0.02] p-6">
+          <div>
+            <span class="rounded-full bg-violet-500/15 px-3 py-1 text-xs font-bold text-violet-300">Próximos lanzamientos</span>
+            <h3 class="mt-4 text-xl font-bold text-white">Encargos, Amigos & Catálogos</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              Espacio listo para añadir las próximas páginas web, sistemas de reservas o herramientas que programemos para clientes y amigos.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs text-slate-300">
+              <span class="rounded-lg bg-white/10 px-2.5 py-1">JavaScript</span>
+              <span class="rounded-lg bg-white/10 px-2.5 py-1">Lucide Icons</span>
+              <span class="rounded-lg bg-white/10 px-2.5 py-1">GitHub</span>
+            </div>
+          </div>
+          <a href="#contacto" class="mt-6 inline-flex items-center gap-2 text-sm font-bold text-violet-300 transition hover:text-violet-200">
+            Cotizar un encargo <i data-lucide="arrow-right" class="h-4 w-4"></i>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="border-t border-white/10 py-20">
+      <div class="relative overflow-hidden rounded-3xl border border-white/15 bg-gradient-to-br from-slate-900 via-slate-950 to-emerald-950/40 p-8 sm:p-12">
+        <h2 class="text-3xl font-extrabold text-white sm:text-4xl">¿Listo para lanzar tu proyecto?</h2>
+        <p class="mt-3 max-w-2xl text-slate-300">
+          Escríbeme por WhatsApp o correo con lo que necesitas —una carrera con verificación de pagos, una tienda, un panel o una landing— y armamos la propuesta.
+        </p>
+
+        <div class="mt-8 grid gap-4 sm:grid-cols-2">
+          <a href="https://wa.link/m2bjjy" target="_blank" class="group flex items-center gap-4 rounded-2xl border border-emerald-400/35 bg-emerald-500/15 p-5 transition hover:bg-emerald-500/25">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-400 text-slate-950 transition group-hover:scale-105">
+              <i data-lucide="message-circle" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-emerald-300">WhatsApp directo</p>
+              <p class="text-base font-bold text-white">wa.link/m2bjjy</p>
+            </div>
+          </a>
+
+          <a href="mailto:jeiberm543@gmail.com" class="group flex items-center gap-4 rounded-2xl border border-white/15 bg-white/5 p-5 transition hover:border-cyan-400/50 hover:bg-white/10">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-cyan-400 text-slate-950 transition group-hover:scale-105">
+              <i data-lucide="mail" class="h-6 w-6"></i>
+            </div>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-cyan-300">Correo electrónico</p>
+              <p class="text-base font-bold text-white">jeiberm543@gmail.com</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-white/10 py-8 text-center text-sm text-slate-500">
+    <p>© 2026 Jeiberson Berra · Desarrollo Web, Carreras & Soluciones Digitales</p>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
